@@ -4,7 +4,7 @@ Welcome to the Dashboard_2.0 wiki!
 #Structure:
 
 * HTML
-[index.html](https://github.com/ciction/Dashboard_2.0/wiki/Index.html)
+- [index.html](https://github.com/ciction/Dashboard_2.0/wiki/Index.html)
 
 # Javascript
 
