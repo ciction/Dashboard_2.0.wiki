@@ -1,12 +1,12 @@
 Welcome to the Dashboard_2.0 wiki!
 
 
-* Structure:
+#Structure:
 
 * HTML
 * Index.html 
 
-* Javascript
+# Javascript
 
 * ConvenienceMethods.js
 * Cube.js
@@ -23,6 +23,6 @@ Welcome to the Dashboard_2.0 wiki!
 * Chart.js
 
 
-* Data flow:
+# Data flow:
 
 
