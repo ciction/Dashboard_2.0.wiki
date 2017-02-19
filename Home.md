@@ -1,12 +1,14 @@
 # HTML:
-- [index.html](https://github.com/ciction/Dashboard_2.0/wiki/Index.html)
+## Index.html
+
+The main dashboard page, it imports all the needed javascript classes (in the right order!).
+The website uses [Materialize CSS](http://materializecss.com/) (a library like bootstrap) for it's layout.
 
 # Javascript:
 
 ##  ConvenienceMethods.js
 
-the main dashboard with all the JavaScript includes.
-Uses [Materialize CSS](http://materializecss.com/) (library like bootstrap).
+Simple methods, for example extension methods on the Javascript Math object  for degree to radian conversion and back.
 
 ## Cube.js
 ## demo.js
