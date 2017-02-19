@@ -3,8 +3,12 @@
 
 # Javascript:
 
-* ConvenienceMethods.js
-* Cube.js
+##  ConvenienceMethods.js
+
+the main dashboard with all the JavaScript includes.
+Uses Materialize CSS (library like bootstrap).
+
+## Cube.js
 * demo.js
 * jquery.fullscreen.js
 * JSONModel.js
